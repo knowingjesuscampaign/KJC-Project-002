@@ -1,0 +1,275 @@
+
+/* GENERAL WEBSITE DESIGN */
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f0;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background-color: #123b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    margin: 5px;
+}
+
+.logo p {
+    color: #e4bd61;
+    margin: 5px;
+}
+
+nav {
+    margin-top: 20px;
+    background-color: #c49a35;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #123b2a;
+}
+
+/* HOME SECTION */
+
+.hero {
+    background: linear-gradient(135deg, #123b2a, #205b40);
+    color: white;
+    text-align: center;
+    padding: 100px 25px;
+}
+
+.small-heading {
+    color: #e4bd61;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    color: #e4bd61;
+    font-size: 38px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 10px;
+}
+
+.hero h3 {
+    color: #e4bd61;
+    font-size: 24px;
+}
+
+.hero-text {
+    max-width: 750px;
+    margin: 25px auto;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c49a35;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #a67e20;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 70px 25px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #123b2a;
+    font-size: 32px;
+}
+
+.section h3 {
+    color: #c49a35;
+}
+
+.section p {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* ABOUT SECTION */
+
+#about {
+    background-color: white;
+}
+
+.motto {
+    color: #123b2a;
+    font-weight: bold;
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 35px;
+}
+
+/* VISION SECTION */
+
+.vision {
+    background-color: #f4f5f0;
+}
+
+.content-box {
+    background-color: white;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.content-box ul {
+    text-align: left;
+    max-width: 600px;
+    margin: auto;
+}
+
+.content-box li {
+    margin: 12px 0;
+}
+
+/* PROJECT SECTION */
+
+.project {
+    background-color: white;
+}
+
+.project .amount {
+    color: #123b2a;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* IMPACT SECTION */
+
+.impact {
+    background-color: #123b2a;
+    color: white;
+}
+
+.impact h2,
+.impact h3 {
+    color: #e4bd61;
+}
+
+.impact-box {
+    background-color: white;
+    color: #123b2a;
+    max-width: 350px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.impact-box h3 {
+    color: #c49a35;
+    font-size: 45px;
+    margin: 0;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    background-color: #f4f5f0;
+}
+
+.contact a {
+    color: #123b2a;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+.contact a:hover {
+    color: #c49a35;
+}
+
+.note {
+    color: #777;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #123b2a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h3 {
+    color: #e4bd61;
+}
+
+/* MOBILE PHONE DISPLAY */
+
+@media screen and (max-width: 700px) {
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 45px 18px;
+    }
+
+    .section h2 {
+        font-size: 25px;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+    }
+}
